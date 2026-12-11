@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "offres": [
   {
    "id": "proximus-mobile-essential",
@@ -448,7 +448,7 @@
    "appels": "illimités",
    "vitesse": "",
    "engagement": "sans engagement",
-   "conditions": "Prix de l'abonnement seul. La reduction de -10 EUR/mois pendant 12 mois (17/08-04/10/2026) est terminee. Nouvelle promo du 05/10 au 01/11/2026, reservee aux nouveaux clients internet qui commandent un mobile en meme temps : -5 EUR/mois pendant 6 mois. Revu le 31/10/2026 sur www2.telenet.be/residential/fr/produits/mobile.html : Mobile Basic 21 EUR (15 Go) et Mobile Unlimited 41 EUR confirmes ; remise combo de -5 / -10 EUR pendant 6 mois, souscription « du 05/10/2026 au 01/11/2026 inclus ». Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Revu le 01/11/2026 : www2.telenet.be redonne les debits (Basic 200/20, Standard 500/30, Turbo jusqu'a 2,5 Gbps / 100 Mbps), les remises internet (-5 / -7 / -9 EUR sur 6 mois) et la remise mobile en combinaison (-5 / -10 EUR sur 6 mois, 3 fois par numero client), pour une souscription du 05/10 au 01/11/2026 inclus. astel.be/operateurs/telenet/promotion, intitulee « novembre 2026 », redonne a l'identique les 9 tarifs etudiants encodes (25 / 29 / 42 / 32,50 / 36,50 / 40 / 44 / 49,50 / 57 EUR). Note du 11/11/2026 : la fiche info mobile officielle de Telenet (www2.telenet.be, non datee) liste des formules \"5 GB a 17,04 EUR\", \"20 GB a 22,29 EUR\" et \"Unlimited a 41,16 EUR\", qui ne portent pas les memes noms ni exactement les memes prix que Mobile Basic (15 Go, 21 EUR) et Mobile Unlimited (41 EUR) de la page produit. La page produit, plus recente et explicitement commerciale, est conservee ; telenet.be/fr/particulier/mobile/abonnements-gsm etait en erreur ce jour. Reconfirme le 21/11/2026 par selectra.be/fr/telecom/fournisseurs/telenet, dont les tableaux packs et internet portent « Tarifs mis a jour le 20/11/2026 » (la page a donc change depuis notre lecture precedente) : internet Basic 56, Standard 65, Turbo 85 ; GSM Basic 15 GB 21, Mobile Unlimited 41 ; internet+mobile Basic+Basic15 66, Standard+Basic15 75, Basic+Unlimited 77, Turbo+Basic15 95, Turbo+Unlimited 106 ; internet+TV Standard+TV 85, Turbo+TV 105 ; internet+mobile+TV Basic+Basic15+TV 86, Standard+Basic15+TV 95, Standard+Unlimited+TV 106, Turbo+Basic15+TV 115, Turbo+Unlimited+TV 126. Dix-sept valeurs sur dix-sept concordent au centime. Attention : le tableau GSM de cette page porte sa propre date d'actualisation, « 05/05/2026 », bien plus ancienne que la signature du 20/11 : les deux prix GSM sont donc moins solides que les prix internet et packs. Note du 06/12/2026 : la page officielle www2.telenet.be/residential/fr/produits/internet-mobile.html ne vend le mobile qu'en COMBINAISON avec un internet et affiche les prix d'appoint « Mobile Basic 5 / 10 EUR » et « Mobile Unlimited 11 / 21 EUR » (prix Starter deal puis prix normal). Ces prix d'appoint de 10 et 21 EUR expliquent exactement nos prix de packs (56 + 10 = 66, 56 + 21 = 77, 65 + 10 = 75, 65 + 21 = 86, 85 + 10 = 95, 85 + 21 = 106), ce qui valide toute la colonne. Mais ils ne disent RIEN du prix du mobile SEUL, qui reste encode a partir de nos sources anterieures : ne pas confondre un prix d'appoint avec un prix d'abonnement autonome. Note du 07/12/2026 : aucune remise encodee sur le mobile seul, et c'est volontaire. www2.telenet.be/residential/fr/promos.html annonce une carte « reduction GSM jusqu'a 20 EUR/mois pendant 12 mois » pour un nouveau client sans internet Telenet (fin le 17/01/2027), mais les pages produit /produits/internet-mobile.html et /produits/internet-mobile-tv.html ecrivent toutes deux que l'offre web « n'est pas valable pour un abonnement mobile seul » et ne s'applique pas aux « abonnements mobiles sans Internet ». test-achats (01/12/2026) ecrit de son cote « GSM seul : aucune promotion pour le moment ». Deux pages du MEME operateur se contredisent et le montant est un « jusqu'a » : rien n'est encode. A CHERCHER AU PROCHAIN RUN : la page qui chiffre cette remise GSM. Nouvelle promo encodee le 10/12/2026 : remise de 12 mois sur l'abonnement mobile SEUL (sans internet Telenet). Trois sources concordent au centime et sur la duree. (1) La carte officielle www2.telenet.be/residential/fr/promos.html intitulee « 12 mois de reduction sur un abonnement mobile » annonce -8,50 EUR/mois sur le Mobile Basic (12,50 EUR au lieu de 21 EUR) et -20 EUR/mois sur le Mobile Unlimited (21 EUR au lieu de 41 EUR), pour toute commande du 07/12/2026 au 17/01/2027 inclus. (2) La page officielle neerlandaise www2.telenet.be/residential/nl/producten/mobiel.html redonne les memes montants en ETIQUETANT le prix promo et le prix normal, et precise les deux conditions : ne pas avoir d'abonnement Telenet Internet a la meme adresse, et augmenter le nombre d'abonnements mobiles a l'adresse pendant la periode ; non cumulable avec une autre promo mobile. (3) astel.be/prix-abonnement/telenet/promotion (« decembre 2026 ») chiffre exactement -8,50 EUR/mois pendant 12 mois (12,50 au lieu de 21) et -20 EUR/mois pendant 12 mois (21 au lieu de 41). ATTENTION, NE PAS CONFONDRE DEUX GRILLES : le mobile pris EN COMBINAISON avec un nouvel internet reste a 5 EUR (Basic) et 11 EUR (Unlimited) pendant 24 mois, ce qui est encode sur les offres de pack ; la presente remise vaut pour le mobile SEUL, sur 12 mois, et les deux sont exclusives l'une de l'autre. La promo est nee le 07/12/2026, soit apres notre run precedent : elle n'etait pas manquee, elle n'existait pas.",
+   "conditions": "Prix de l'abonnement seul. La reduction de -10 EUR/mois pendant 12 mois (17/08-04/10/2026) est terminee. Nouvelle promo du 05/10 au 01/11/2026, reservee aux nouveaux clients internet qui commandent un mobile en meme temps : -5 EUR/mois pendant 6 mois. Revu le 31/10/2026 sur www2.telenet.be/residential/fr/produits/mobile.html : Mobile Basic 21 EUR (15 Go) et Mobile Unlimited 41 EUR confirmes ; remise combo de -5 / -10 EUR pendant 6 mois, souscription « du 05/10/2026 au 01/11/2026 inclus ». Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Revu le 01/11/2026 : www2.telenet.be redonne les debits (Basic 200/20, Standard 500/30, Turbo jusqu'a 2,5 Gbps / 100 Mbps), les remises internet (-5 / -7 / -9 EUR sur 6 mois) et la remise mobile en combinaison (-5 / -10 EUR sur 6 mois, 3 fois par numero client), pour une souscription du 05/10 au 01/11/2026 inclus. astel.be/operateurs/telenet/promotion, intitulee « novembre 2026 », redonne a l'identique les 9 tarifs etudiants encodes (25 / 29 / 42 / 32,50 / 36,50 / 40 / 44 / 49,50 / 57 EUR). Note du 11/11/2026 : la fiche info mobile officielle de Telenet (www2.telenet.be, non datee) liste des formules \"5 GB a 17,04 EUR\", \"20 GB a 22,29 EUR\" et \"Unlimited a 41,16 EUR\", qui ne portent pas les memes noms ni exactement les memes prix que Mobile Basic (15 Go, 21 EUR) et Mobile Unlimited (41 EUR) de la page produit. La page produit, plus recente et explicitement commerciale, est conservee ; telenet.be/fr/particulier/mobile/abonnements-gsm etait en erreur ce jour. Reconfirme le 21/11/2026 par selectra.be/fr/telecom/fournisseurs/telenet, dont les tableaux packs et internet portent « Tarifs mis a jour le 20/11/2026 » (la page a donc change depuis notre lecture precedente) : internet Basic 56, Standard 65, Turbo 85 ; GSM Basic 15 GB 21, Mobile Unlimited 41 ; internet+mobile Basic+Basic15 66, Standard+Basic15 75, Basic+Unlimited 77, Turbo+Basic15 95, Turbo+Unlimited 106 ; internet+TV Standard+TV 85, Turbo+TV 105 ; internet+mobile+TV Basic+Basic15+TV 86, Standard+Basic15+TV 95, Standard+Unlimited+TV 106, Turbo+Basic15+TV 115, Turbo+Unlimited+TV 126. Dix-sept valeurs sur dix-sept concordent au centime. Attention : le tableau GSM de cette page porte sa propre date d'actualisation, « 05/05/2026 », bien plus ancienne que la signature du 20/11 : les deux prix GSM sont donc moins solides que les prix internet et packs. Note du 06/12/2026 : la page officielle www2.telenet.be/residential/fr/produits/internet-mobile.html ne vend le mobile qu'en COMBINAISON avec un internet et affiche les prix d'appoint « Mobile Basic 5 / 10 EUR » et « Mobile Unlimited 11 / 21 EUR » (prix Starter deal puis prix normal). Ces prix d'appoint de 10 et 21 EUR expliquent exactement nos prix de packs (56 + 10 = 66, 56 + 21 = 77, 65 + 10 = 75, 65 + 21 = 86, 85 + 10 = 95, 85 + 21 = 106), ce qui valide toute la colonne. Mais ils ne disent RIEN du prix du mobile SEUL, qui reste encode a partir de nos sources anterieures : ne pas confondre un prix d'appoint avec un prix d'abonnement autonome. Note du 07/12/2026 : aucune remise encodee sur le mobile seul, et c'est volontaire. www2.telenet.be/residential/fr/promos.html annonce une carte « reduction GSM jusqu'a 20 EUR/mois pendant 12 mois » pour un nouveau client sans internet Telenet (fin le 17/01/2027), mais les pages produit /produits/internet-mobile.html et /produits/internet-mobile-tv.html ecrivent toutes deux que l'offre web « n'est pas valable pour un abonnement mobile seul » et ne s'applique pas aux « abonnements mobiles sans Internet ». test-achats (01/12/2026) ecrit de son cote « GSM seul : aucune promotion pour le moment ». Deux pages du MEME operateur se contredisent et le montant est un « jusqu'a » : rien n'est encode. A CHERCHER AU PROCHAIN RUN : la page qui chiffre cette remise GSM. Nouvelle promo encodee le 10/12/2026 : remise de 12 mois sur l'abonnement mobile SEUL (sans internet Telenet). Trois sources concordent au centime et sur la duree. (1) La carte officielle www2.telenet.be/residential/fr/promos.html intitulee « 12 mois de reduction sur un abonnement mobile » annonce -8,50 EUR/mois sur le Mobile Basic (12,50 EUR au lieu de 21 EUR) et -20 EUR/mois sur le Mobile Unlimited (21 EUR au lieu de 41 EUR), pour toute commande du 07/12/2026 au 17/01/2027 inclus. (2) La page officielle neerlandaise www2.telenet.be/residential/nl/producten/mobiel.html redonne les memes montants en ETIQUETANT le prix promo et le prix normal, et precise les deux conditions : ne pas avoir d'abonnement Telenet Internet a la meme adresse, et augmenter le nombre d'abonnements mobiles a l'adresse pendant la periode ; non cumulable avec une autre promo mobile. (3) astel.be/prix-abonnement/telenet/promotion (« decembre 2026 ») chiffre exactement -8,50 EUR/mois pendant 12 mois (12,50 au lieu de 21) et -20 EUR/mois pendant 12 mois (21 au lieu de 41). ATTENTION, NE PAS CONFONDRE DEUX GRILLES : le mobile pris EN COMBINAISON avec un nouvel internet reste a 5 EUR (Basic) et 11 EUR (Unlimited) pendant 24 mois, ce qui est encode sur les offres de pack ; la presente remise vaut pour le mobile SEUL, sur 12 mois, et les deux sont exclusives l'une de l'autre. La promo est nee le 07/12/2026, soit apres notre run precedent : elle n'etait pas manquee, elle n'existait pas. Reconfirme le 11/12/2026 par DEUX lectures en direct : la page officielle www2.telenet.be/residential/fr/promos.html, dont la section de conditions « 12 mois de reduction sur l'abonnement mobile » redonne au centime -8,50 EUR (12,50 au lieu de 21) et -20 EUR (21 au lieu de 41) pour une periode promotionnelle du 07/12/2026 au 17/01/2027 inclus, et astel.be/operateurs/telenet/promotion (« decembre 2026 »), dont le bloc « Promotion Telenet de fin d'annee sur les abonnements mobiles » affiche « 12,50 EUR/mois pendant 12 mois, puis 21 EUR » et « 21 EUR/mois pendant 12 mois, puis 41 EUR », avec la condition « devenir un nouveau client Telenet uniquement pour le gsm ». Quatrieme jour de la promo, deuxieme jour de concordance officiel + comparateur. La page officielle precise en outre que la Reduction prend fin si le client commande un abonnement Telenet Internet pendant la periode de reduction, ce qui confirme que cette grille mobile seul et la grille mobile en combinaison (5 EUR / 11 EUR sur 24 mois) sont exclusives.",
    "jeune": false,
    "regions": [
     "VL",
@@ -457,7 +457,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/mobile.html",
    "source": "www2.telenet.be (FR + NL) + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-mobile-unlimited",
@@ -474,7 +474,7 @@
    "appels": "illimités",
    "vitesse": "",
    "engagement": "sans engagement",
-   "conditions": "Prix de l'abonnement seul. La reduction de -10 EUR/mois pendant 12 mois (17/08-04/10/2026) est terminee. Nouvelle promo du 05/10 au 01/11/2026, reservee aux nouveaux clients internet qui commandent un mobile en meme temps : -10 EUR/mois pendant 6 mois. Revu le 31/10/2026 sur www2.telenet.be/residential/fr/produits/mobile.html : Mobile Basic 21 EUR (15 Go) et Mobile Unlimited 41 EUR confirmes ; remise combo de -5 / -10 EUR pendant 6 mois, souscription « du 05/10/2026 au 01/11/2026 inclus ». Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Revu le 01/11/2026 : www2.telenet.be redonne les debits (Basic 200/20, Standard 500/30, Turbo jusqu'a 2,5 Gbps / 100 Mbps), les remises internet (-5 / -7 / -9 EUR sur 6 mois) et la remise mobile en combinaison (-5 / -10 EUR sur 6 mois, 3 fois par numero client), pour une souscription du 05/10 au 01/11/2026 inclus. astel.be/operateurs/telenet/promotion, intitulee « novembre 2026 », redonne a l'identique les 9 tarifs etudiants encodes (25 / 29 / 42 / 32,50 / 36,50 / 40 / 44 / 49,50 / 57 EUR). Reconfirme le 21/11/2026 par selectra.be/fr/telecom/fournisseurs/telenet, dont les tableaux packs et internet portent « Tarifs mis a jour le 20/11/2026 » (la page a donc change depuis notre lecture precedente) : internet Basic 56, Standard 65, Turbo 85 ; GSM Basic 15 GB 21, Mobile Unlimited 41 ; internet+mobile Basic+Basic15 66, Standard+Basic15 75, Basic+Unlimited 77, Turbo+Basic15 95, Turbo+Unlimited 106 ; internet+TV Standard+TV 85, Turbo+TV 105 ; internet+mobile+TV Basic+Basic15+TV 86, Standard+Basic15+TV 95, Standard+Unlimited+TV 106, Turbo+Basic15+TV 115, Turbo+Unlimited+TV 126. Dix-sept valeurs sur dix-sept concordent au centime. Attention : le tableau GSM de cette page porte sa propre date d'actualisation, « 05/05/2026 », bien plus ancienne que la signature du 20/11 : les deux prix GSM sont donc moins solides que les prix internet et packs. Note du 06/12/2026 : la page officielle www2.telenet.be/residential/fr/produits/internet-mobile.html ne vend le mobile qu'en COMBINAISON avec un internet et affiche les prix d'appoint « Mobile Basic 5 / 10 EUR » et « Mobile Unlimited 11 / 21 EUR » (prix Starter deal puis prix normal). Ces prix d'appoint de 10 et 21 EUR expliquent exactement nos prix de packs (56 + 10 = 66, 56 + 21 = 77, 65 + 10 = 75, 65 + 21 = 86, 85 + 10 = 95, 85 + 21 = 106), ce qui valide toute la colonne. Mais ils ne disent RIEN du prix du mobile SEUL, qui reste encode a partir de nos sources anterieures : ne pas confondre un prix d'appoint avec un prix d'abonnement autonome. Note du 07/12/2026 : aucune remise encodee sur le mobile seul, et c'est volontaire. www2.telenet.be/residential/fr/promos.html annonce une carte « reduction GSM jusqu'a 20 EUR/mois pendant 12 mois » pour un nouveau client sans internet Telenet (fin le 17/01/2027), mais les pages produit /produits/internet-mobile.html et /produits/internet-mobile-tv.html ecrivent toutes deux que l'offre web « n'est pas valable pour un abonnement mobile seul » et ne s'applique pas aux « abonnements mobiles sans Internet ». test-achats (01/12/2026) ecrit de son cote « GSM seul : aucune promotion pour le moment ». Deux pages du MEME operateur se contredisent et le montant est un « jusqu'a » : rien n'est encode. A CHERCHER AU PROCHAIN RUN : la page qui chiffre cette remise GSM. Nouvelle promo encodee le 10/12/2026 : remise de 12 mois sur l'abonnement mobile SEUL (sans internet Telenet). Trois sources concordent au centime et sur la duree. (1) La carte officielle www2.telenet.be/residential/fr/promos.html intitulee « 12 mois de reduction sur un abonnement mobile » annonce -8,50 EUR/mois sur le Mobile Basic (12,50 EUR au lieu de 21 EUR) et -20 EUR/mois sur le Mobile Unlimited (21 EUR au lieu de 41 EUR), pour toute commande du 07/12/2026 au 17/01/2027 inclus. (2) La page officielle neerlandaise www2.telenet.be/residential/nl/producten/mobiel.html redonne les memes montants en ETIQUETANT le prix promo et le prix normal, et precise les deux conditions : ne pas avoir d'abonnement Telenet Internet a la meme adresse, et augmenter le nombre d'abonnements mobiles a l'adresse pendant la periode ; non cumulable avec une autre promo mobile. (3) astel.be/prix-abonnement/telenet/promotion (« decembre 2026 ») chiffre exactement -8,50 EUR/mois pendant 12 mois (12,50 au lieu de 21) et -20 EUR/mois pendant 12 mois (21 au lieu de 41). ATTENTION, NE PAS CONFONDRE DEUX GRILLES : le mobile pris EN COMBINAISON avec un nouvel internet reste a 5 EUR (Basic) et 11 EUR (Unlimited) pendant 24 mois, ce qui est encode sur les offres de pack ; la presente remise vaut pour le mobile SEUL, sur 12 mois, et les deux sont exclusives l'une de l'autre. La promo est nee le 07/12/2026, soit apres notre run precedent : elle n'etait pas manquee, elle n'existait pas.",
+   "conditions": "Prix de l'abonnement seul. La reduction de -10 EUR/mois pendant 12 mois (17/08-04/10/2026) est terminee. Nouvelle promo du 05/10 au 01/11/2026, reservee aux nouveaux clients internet qui commandent un mobile en meme temps : -10 EUR/mois pendant 6 mois. Revu le 31/10/2026 sur www2.telenet.be/residential/fr/produits/mobile.html : Mobile Basic 21 EUR (15 Go) et Mobile Unlimited 41 EUR confirmes ; remise combo de -5 / -10 EUR pendant 6 mois, souscription « du 05/10/2026 au 01/11/2026 inclus ». Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Revu le 01/11/2026 : www2.telenet.be redonne les debits (Basic 200/20, Standard 500/30, Turbo jusqu'a 2,5 Gbps / 100 Mbps), les remises internet (-5 / -7 / -9 EUR sur 6 mois) et la remise mobile en combinaison (-5 / -10 EUR sur 6 mois, 3 fois par numero client), pour une souscription du 05/10 au 01/11/2026 inclus. astel.be/operateurs/telenet/promotion, intitulee « novembre 2026 », redonne a l'identique les 9 tarifs etudiants encodes (25 / 29 / 42 / 32,50 / 36,50 / 40 / 44 / 49,50 / 57 EUR). Reconfirme le 21/11/2026 par selectra.be/fr/telecom/fournisseurs/telenet, dont les tableaux packs et internet portent « Tarifs mis a jour le 20/11/2026 » (la page a donc change depuis notre lecture precedente) : internet Basic 56, Standard 65, Turbo 85 ; GSM Basic 15 GB 21, Mobile Unlimited 41 ; internet+mobile Basic+Basic15 66, Standard+Basic15 75, Basic+Unlimited 77, Turbo+Basic15 95, Turbo+Unlimited 106 ; internet+TV Standard+TV 85, Turbo+TV 105 ; internet+mobile+TV Basic+Basic15+TV 86, Standard+Basic15+TV 95, Standard+Unlimited+TV 106, Turbo+Basic15+TV 115, Turbo+Unlimited+TV 126. Dix-sept valeurs sur dix-sept concordent au centime. Attention : le tableau GSM de cette page porte sa propre date d'actualisation, « 05/05/2026 », bien plus ancienne que la signature du 20/11 : les deux prix GSM sont donc moins solides que les prix internet et packs. Note du 06/12/2026 : la page officielle www2.telenet.be/residential/fr/produits/internet-mobile.html ne vend le mobile qu'en COMBINAISON avec un internet et affiche les prix d'appoint « Mobile Basic 5 / 10 EUR » et « Mobile Unlimited 11 / 21 EUR » (prix Starter deal puis prix normal). Ces prix d'appoint de 10 et 21 EUR expliquent exactement nos prix de packs (56 + 10 = 66, 56 + 21 = 77, 65 + 10 = 75, 65 + 21 = 86, 85 + 10 = 95, 85 + 21 = 106), ce qui valide toute la colonne. Mais ils ne disent RIEN du prix du mobile SEUL, qui reste encode a partir de nos sources anterieures : ne pas confondre un prix d'appoint avec un prix d'abonnement autonome. Note du 07/12/2026 : aucune remise encodee sur le mobile seul, et c'est volontaire. www2.telenet.be/residential/fr/promos.html annonce une carte « reduction GSM jusqu'a 20 EUR/mois pendant 12 mois » pour un nouveau client sans internet Telenet (fin le 17/01/2027), mais les pages produit /produits/internet-mobile.html et /produits/internet-mobile-tv.html ecrivent toutes deux que l'offre web « n'est pas valable pour un abonnement mobile seul » et ne s'applique pas aux « abonnements mobiles sans Internet ». test-achats (01/12/2026) ecrit de son cote « GSM seul : aucune promotion pour le moment ». Deux pages du MEME operateur se contredisent et le montant est un « jusqu'a » : rien n'est encode. A CHERCHER AU PROCHAIN RUN : la page qui chiffre cette remise GSM. Nouvelle promo encodee le 10/12/2026 : remise de 12 mois sur l'abonnement mobile SEUL (sans internet Telenet). Trois sources concordent au centime et sur la duree. (1) La carte officielle www2.telenet.be/residential/fr/promos.html intitulee « 12 mois de reduction sur un abonnement mobile » annonce -8,50 EUR/mois sur le Mobile Basic (12,50 EUR au lieu de 21 EUR) et -20 EUR/mois sur le Mobile Unlimited (21 EUR au lieu de 41 EUR), pour toute commande du 07/12/2026 au 17/01/2027 inclus. (2) La page officielle neerlandaise www2.telenet.be/residential/nl/producten/mobiel.html redonne les memes montants en ETIQUETANT le prix promo et le prix normal, et precise les deux conditions : ne pas avoir d'abonnement Telenet Internet a la meme adresse, et augmenter le nombre d'abonnements mobiles a l'adresse pendant la periode ; non cumulable avec une autre promo mobile. (3) astel.be/prix-abonnement/telenet/promotion (« decembre 2026 ») chiffre exactement -8,50 EUR/mois pendant 12 mois (12,50 au lieu de 21) et -20 EUR/mois pendant 12 mois (21 au lieu de 41). ATTENTION, NE PAS CONFONDRE DEUX GRILLES : le mobile pris EN COMBINAISON avec un nouvel internet reste a 5 EUR (Basic) et 11 EUR (Unlimited) pendant 24 mois, ce qui est encode sur les offres de pack ; la presente remise vaut pour le mobile SEUL, sur 12 mois, et les deux sont exclusives l'une de l'autre. La promo est nee le 07/12/2026, soit apres notre run precedent : elle n'etait pas manquee, elle n'existait pas. Reconfirme le 11/12/2026 par DEUX lectures en direct : la page officielle www2.telenet.be/residential/fr/promos.html, dont la section de conditions « 12 mois de reduction sur l'abonnement mobile » redonne au centime -8,50 EUR (12,50 au lieu de 21) et -20 EUR (21 au lieu de 41) pour une periode promotionnelle du 07/12/2026 au 17/01/2027 inclus, et astel.be/operateurs/telenet/promotion (« decembre 2026 »), dont le bloc « Promotion Telenet de fin d'annee sur les abonnements mobiles » affiche « 12,50 EUR/mois pendant 12 mois, puis 21 EUR » et « 21 EUR/mois pendant 12 mois, puis 41 EUR », avec la condition « devenir un nouveau client Telenet uniquement pour le gsm ». Quatrieme jour de la promo, deuxieme jour de concordance officiel + comparateur. La page officielle precise en outre que la Reduction prend fin si le client commande un abonnement Telenet Internet pendant la periode de reduction, ce qui confirme que cette grille mobile seul et la grille mobile en combinaison (5 EUR / 11 EUR sur 24 mois) sont exclusives.",
    "jeune": false,
    "regions": [
     "VL",
@@ -483,7 +483,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/mobile.html",
    "source": "www2.telenet.be (FR + NL) + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-mobile-junior",
@@ -536,7 +536,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "base-20",
@@ -563,7 +563,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans/base-20.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "base-29",
@@ -590,7 +590,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "base-39",
@@ -617,7 +617,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "mobilevikings-10go",
@@ -1558,7 +1558,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-internet-standard",
@@ -1584,7 +1584,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-standard-tv",
@@ -1610,7 +1610,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-standard-mobile",
@@ -1636,7 +1636,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "voo-net-super-relax",
@@ -2675,7 +2675,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "scarlet-duo",
@@ -3481,7 +3481,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "astel.be + www2.telenet.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-basic-mobile",
@@ -3507,7 +3507,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "astel.be + www2.telenet.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-basic-tv-mobile-unlimited",
@@ -3533,7 +3533,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "astel.be + test-achats.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "undo-zero-waste-sms",
@@ -4581,7 +4581,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "source": "https://www.astel.be/operateurs/telenet/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-standard-mobile-unlimited",
@@ -4607,7 +4607,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "source": "https://www.astel.be/operateurs/telenet/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-turbo-mobile-basic",
@@ -4633,7 +4633,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "source": "https://www.astel.be/operateurs/telenet/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "id": "telenet-turbo-mobile-unlimited",
@@ -4659,7 +4659,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "source": "https://www.astel.be/operateurs/telenet/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-10"
+   "date_verif": "2026-12-11"
   },
   {
    "frais_activation": 0,
@@ -4893,7 +4893,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "90 EUR/mois pendant 24 mois au lieu de 105 EUR (-15 EUR/mois sur l'internet, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 24,
    "promo_prix_mensuel": 90,
@@ -4919,7 +4919,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "66 EUR/mois pendant 24 mois au lieu de 86 EUR (-20 EUR/mois : -15 EUR sur l'internet et -5 EUR sur le Mobile Basic, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 24,
    "promo_prix_mensuel": 66,
@@ -4945,7 +4945,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "75 EUR/mois pendant 24 mois au lieu de 95 EUR (-20 EUR/mois : -15 EUR sur l'internet et -5 EUR sur le Mobile Basic, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 24,
    "promo_prix_mensuel": 75,
@@ -4971,7 +4971,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "81 EUR/mois pendant 24 mois au lieu de 106 EUR (-25 EUR/mois : -15 EUR sur l'internet et -10 EUR sur le Mobile Unlimited, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 24,
    "promo_prix_mensuel": 81,
@@ -4997,7 +4997,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "https://www.astel.be/operateurs/telenet/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 0,
    "promo_prix_mensuel": null,
@@ -5023,7 +5023,7 @@
    "lien": "https://www2.telenet.be/residential/nl/producten/one.html",
    "source": "www2.telenet.be + selectra.be + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-10",
+   "date_verif": "2026-12-11",
    "promo_texte": "101 EUR/mois pendant 24 mois au lieu de 126 EUR (-25 EUR/mois : -15 EUR sur l'internet et -10 EUR sur le Mobile Unlimited, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; Promo de fete du 02/11/2026 au 17/01/2027 inclus : appareil a prix reduit a la souscription (ex. TV TCL 55\" QLED a 59 EUR au lieu de 599 EUR, robot aspirateur Roborock a 59 EUR au lieu de 699 EUR) + activation et installation offertes (valeur 135 EUR) ; 6 mois de streaming offerts (Netflix, Disney+ ou Streamz) jusqu'au 31/05/2027",
    "promo_mois": 24,
    "promo_prix_mensuel": 101,
@@ -7651,6 +7651,84 @@
    "source": "test-achats.be/hightech/telecom/news/wva-mobile (27/07/2026) et selectra.be/fr/telecom/actualites/carrefour-mega-van-aert-nouvelles-marques-telecom-marche-sature (09/10/2026)",
    "a_verifier": true,
    "date_verif": "2026-11-11"
+  },
+  {
+   "id": "telenet-standard-tv-fixe-mobile-unlimited",
+   "operateur": "Telenet",
+   "produit": "pack",
+   "nom": "Internet Standard + decodeur TV + telephone fixe + Mobile Unlimited",
+   "prix_mensuel": 108,
+   "promo_texte": "83 EUR/mois pendant 24 mois au lieu de 108 EUR (-25 EUR/mois : -15 EUR sur l'internet et -10 EUR sur le Mobile Unlimited, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; activation et installation offertes (135 EUR) et 6 mois de streaming offerts jusqu'au 31/05/2027",
+   "promo_mois": 24,
+   "promo_prix_mensuel": 83,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "mobile illimité (300 Go a pleine vitesse puis 1 Mbps) ; internet fixe illimité",
+   "appels": "illimités",
+   "vitesse": "500 Mbps / 30 Mbps",
+   "engagement": "sans engagement",
+   "conditions": "Nouvelle offre encodee le 11/12/2026 au titre de la regle des quatre conditions du projet. 1) MECANISME publie par l'operateur : www2.telenet.be/residential/fr/promos.html, section « Offre web », lue en direct le 11/12/2026 : remise mensuelle fixe de 15 EUR pendant 24 mois sur un nouvel abonnement Internet Basic/Standard/Turbo commande en ligne, periode promotionnelle du 01/12/2026 au 17/01/2027 inclus. 2) DECOMPOSITION chiffree par la meme page : « Mobile (uniquement en combinaison avec un nouvel abonnement Internet) : Basic 5 EUR au lieu de 10 EUR, Unlimited 11 EUR au lieu de 21 EUR », soit -5 EUR sur le Mobile Basic et -10 EUR sur le Mobile Unlimited. 3) PRIX DE REFERENCE confirme au centime par deux sources : astel.be/operateurs/telenet/promotion (« decembre 2026 »), lue en direct le 11/12/2026, qui chiffre une a une les 12 variantes « avec telephone fixe » (Basic+fixe 58, Standard+fixe 67, Turbo+fixe 87 ; Basic+TV+fixe 78, Standard+TV+fixe 87, Turbo+TV+fixe 107 ; Basic+TV+fixe+Basic15 88, Standard+TV+fixe+Basic15 97, Turbo+TV+fixe+Basic15 117 ; Basic+TV+fixe+Unlimited 99, Standard+TV+fixe+Unlimited 108, Turbo+TV+fixe+Unlimited 128), et selectra.be/fr/telecom/fournisseurs/telenet, tableau « Packs internet + mobile + TV + telephone fixe » portant « Tarifs mis a jour le 10/12/2026 ». 4) RESULTAT publie independamment par ce meme tableau selectra, egal au centime au prix de reference moins la decomposition officielle. La ligne fixe vaut exactement +2 EUR par rapport a la variante sans fixe deja encodee, sur le prix de reference comme sur le prix promo, ce qui boucle l'arithmetique dans les deux sens. TROIS variantes seulement sur six ont ete encodees : Basic+TV+fixe+Basic15 est refuse (selectra annonce 66 quand la decomposition donne 68), Standard+TV+fixe+Basic15 est refuse (Astel chiffre la reference a 97 et selectra a 97,50 : pas de concordance au centime), et Basic+TV+fixe+Unlimited est refuse (selectra annonce 85 quand la decomposition donne 74). Le cashback Astel (25 a 50 EUR) n'est pas une remise d'operateur et n'entre pas dans le prix. Activation et installation offertes (135 EUR) ; 6 mois de streaming offerts (Netflix Standard, Disney+ Standard, HBO Max Standard ou Streamz Premium a 0 EUR) du 17/08/2026 au 31/05/2027 inclus. Offre web non cumulable avec la Promo de fete ni avec les autres promotions Internet/Mobile. A REVERIFIER AU PROCHAIN RUN : ces trois prix promo sont derives, pas affiches par l'operateur. Variante avec telephone fixe (appels illimites) du pack telenet-standard-tv-mobile-unlimited (reference 106, promo 81) : +2 EUR sur les deux prix. selectra chiffre ce pack 83 au lieu de 108.",
+   "jeune": false,
+   "regions": [
+    "VL",
+    "BXL"
+   ],
+   "lien": "https://www2.telenet.be/residential/fr/promos.html",
+   "source": "www2.telenet.be + astel.be + selectra.be",
+   "a_verifier": false,
+   "date_verif": "2026-12-11"
+  },
+  {
+   "id": "telenet-turbo-tv-fixe-mobile-basic",
+   "operateur": "Telenet",
+   "produit": "pack",
+   "nom": "Internet Turbo + decodeur TV + telephone fixe + Mobile Basic",
+   "prix_mensuel": 117,
+   "promo_texte": "97 EUR/mois pendant 24 mois au lieu de 117 EUR (-20 EUR/mois : -15 EUR sur l'internet et -5 EUR sur le Mobile Basic, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; activation et installation offertes (135 EUR) et 6 mois de streaming offerts jusqu'au 31/05/2027",
+   "promo_mois": 24,
+   "promo_prix_mensuel": 97,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "15 GB (mobile) ; internet fixe illimité",
+   "appels": "illimités",
+   "vitesse": "2,5 Gbps / 100 Mbps",
+   "engagement": "sans engagement",
+   "conditions": "Nouvelle offre encodee le 11/12/2026 au titre de la regle des quatre conditions du projet. 1) MECANISME publie par l'operateur : www2.telenet.be/residential/fr/promos.html, section « Offre web », lue en direct le 11/12/2026 : remise mensuelle fixe de 15 EUR pendant 24 mois sur un nouvel abonnement Internet Basic/Standard/Turbo commande en ligne, periode promotionnelle du 01/12/2026 au 17/01/2027 inclus. 2) DECOMPOSITION chiffree par la meme page : « Mobile (uniquement en combinaison avec un nouvel abonnement Internet) : Basic 5 EUR au lieu de 10 EUR, Unlimited 11 EUR au lieu de 21 EUR », soit -5 EUR sur le Mobile Basic et -10 EUR sur le Mobile Unlimited. 3) PRIX DE REFERENCE confirme au centime par deux sources : astel.be/operateurs/telenet/promotion (« decembre 2026 »), lue en direct le 11/12/2026, qui chiffre une a une les 12 variantes « avec telephone fixe » (Basic+fixe 58, Standard+fixe 67, Turbo+fixe 87 ; Basic+TV+fixe 78, Standard+TV+fixe 87, Turbo+TV+fixe 107 ; Basic+TV+fixe+Basic15 88, Standard+TV+fixe+Basic15 97, Turbo+TV+fixe+Basic15 117 ; Basic+TV+fixe+Unlimited 99, Standard+TV+fixe+Unlimited 108, Turbo+TV+fixe+Unlimited 128), et selectra.be/fr/telecom/fournisseurs/telenet, tableau « Packs internet + mobile + TV + telephone fixe » portant « Tarifs mis a jour le 10/12/2026 ». 4) RESULTAT publie independamment par ce meme tableau selectra, egal au centime au prix de reference moins la decomposition officielle. La ligne fixe vaut exactement +2 EUR par rapport a la variante sans fixe deja encodee, sur le prix de reference comme sur le prix promo, ce qui boucle l'arithmetique dans les deux sens. TROIS variantes seulement sur six ont ete encodees : Basic+TV+fixe+Basic15 est refuse (selectra annonce 66 quand la decomposition donne 68), Standard+TV+fixe+Basic15 est refuse (Astel chiffre la reference a 97 et selectra a 97,50 : pas de concordance au centime), et Basic+TV+fixe+Unlimited est refuse (selectra annonce 85 quand la decomposition donne 74). Le cashback Astel (25 a 50 EUR) n'est pas une remise d'operateur et n'entre pas dans le prix. Activation et installation offertes (135 EUR) ; 6 mois de streaming offerts (Netflix Standard, Disney+ Standard, HBO Max Standard ou Streamz Premium a 0 EUR) du 17/08/2026 au 31/05/2027 inclus. Offre web non cumulable avec la Promo de fete ni avec les autres promotions Internet/Mobile. A REVERIFIER AU PROCHAIN RUN : ces trois prix promo sont derives, pas affiches par l'operateur. Variante avec telephone fixe du pack telenet-turbo-tv-mobile (reference 115), qui reste lui-meme SANS remise encodee parce que selectra y annonce -24 EUR quand la decomposition officielle donne -20 EUR. Ici, sur la variante avec fixe, selectra annonce 97 au lieu de 117, soit exactement -20 EUR : l'arithmetique boucle, et c'est la seule raison pour laquelle cette variante est encodee alors que sa jumelle sans fixe ne l'est pas. Incoherence interne a selectra a signaler au prochain run : elle applique -24 EUR a la variante sans fixe et -20 EUR a celle avec fixe.",
+   "jeune": false,
+   "regions": [
+    "VL",
+    "BXL"
+   ],
+   "lien": "https://www2.telenet.be/residential/fr/promos.html",
+   "source": "www2.telenet.be + astel.be + selectra.be",
+   "a_verifier": false,
+   "date_verif": "2026-12-11"
+  },
+  {
+   "id": "telenet-turbo-tv-fixe-mobile-unlimited",
+   "operateur": "Telenet",
+   "produit": "pack",
+   "nom": "Internet Turbo + decodeur TV + telephone fixe + Mobile Unlimited",
+   "prix_mensuel": 128,
+   "promo_texte": "103 EUR/mois pendant 24 mois au lieu de 128 EUR (-25 EUR/mois : -15 EUR sur l'internet et -10 EUR sur le Mobile Unlimited, offre web pour les nouveaux clients), commande en ligne du 01/12/2026 au 17/01/2027 inclus ; activation et installation offertes (135 EUR) et 6 mois de streaming offerts jusqu'au 31/05/2027",
+   "promo_mois": 24,
+   "promo_prix_mensuel": 103,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "mobile illimité (300 Go a pleine vitesse puis 1 Mbps) ; internet fixe illimité",
+   "appels": "illimités",
+   "vitesse": "2,5 Gbps / 100 Mbps",
+   "engagement": "sans engagement",
+   "conditions": "Nouvelle offre encodee le 11/12/2026 au titre de la regle des quatre conditions du projet. 1) MECANISME publie par l'operateur : www2.telenet.be/residential/fr/promos.html, section « Offre web », lue en direct le 11/12/2026 : remise mensuelle fixe de 15 EUR pendant 24 mois sur un nouvel abonnement Internet Basic/Standard/Turbo commande en ligne, periode promotionnelle du 01/12/2026 au 17/01/2027 inclus. 2) DECOMPOSITION chiffree par la meme page : « Mobile (uniquement en combinaison avec un nouvel abonnement Internet) : Basic 5 EUR au lieu de 10 EUR, Unlimited 11 EUR au lieu de 21 EUR », soit -5 EUR sur le Mobile Basic et -10 EUR sur le Mobile Unlimited. 3) PRIX DE REFERENCE confirme au centime par deux sources : astel.be/operateurs/telenet/promotion (« decembre 2026 »), lue en direct le 11/12/2026, qui chiffre une a une les 12 variantes « avec telephone fixe » (Basic+fixe 58, Standard+fixe 67, Turbo+fixe 87 ; Basic+TV+fixe 78, Standard+TV+fixe 87, Turbo+TV+fixe 107 ; Basic+TV+fixe+Basic15 88, Standard+TV+fixe+Basic15 97, Turbo+TV+fixe+Basic15 117 ; Basic+TV+fixe+Unlimited 99, Standard+TV+fixe+Unlimited 108, Turbo+TV+fixe+Unlimited 128), et selectra.be/fr/telecom/fournisseurs/telenet, tableau « Packs internet + mobile + TV + telephone fixe » portant « Tarifs mis a jour le 10/12/2026 ». 4) RESULTAT publie independamment par ce meme tableau selectra, egal au centime au prix de reference moins la decomposition officielle. La ligne fixe vaut exactement +2 EUR par rapport a la variante sans fixe deja encodee, sur le prix de reference comme sur le prix promo, ce qui boucle l'arithmetique dans les deux sens. TROIS variantes seulement sur six ont ete encodees : Basic+TV+fixe+Basic15 est refuse (selectra annonce 66 quand la decomposition donne 68), Standard+TV+fixe+Basic15 est refuse (Astel chiffre la reference a 97 et selectra a 97,50 : pas de concordance au centime), et Basic+TV+fixe+Unlimited est refuse (selectra annonce 85 quand la decomposition donne 74). Le cashback Astel (25 a 50 EUR) n'est pas une remise d'operateur et n'entre pas dans le prix. Activation et installation offertes (135 EUR) ; 6 mois de streaming offerts (Netflix Standard, Disney+ Standard, HBO Max Standard ou Streamz Premium a 0 EUR) du 17/08/2026 au 31/05/2027 inclus. Offre web non cumulable avec la Promo de fete ni avec les autres promotions Internet/Mobile. A REVERIFIER AU PROCHAIN RUN : ces trois prix promo sont derives, pas affiches par l'operateur. Variante avec telephone fixe du pack telenet-turbo-tv-mobile-unlimited (reference 126, promo 101) : +2 EUR sur les deux prix. selectra chiffre ce pack 103 au lieu de 128.",
+   "jeune": false,
+   "regions": [
+    "VL",
+    "BXL"
+   ],
+   "lien": "https://www2.telenet.be/residential/fr/promos.html",
+   "source": "www2.telenet.be + astel.be + selectra.be",
+   "a_verifier": false,
+   "date_verif": "2026-12-11"
   }
  ]
 }
