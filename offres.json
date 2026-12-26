@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-26",
  "offres": [
   {
    "id": "proximus-mobile-essential",
@@ -26,7 +26,7 @@
    "lien": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "source": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-mobile-easy",
@@ -53,7 +53,7 @@
    "lien": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "source": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-mobile-smart",
@@ -80,7 +80,7 @@
    "lien": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "source": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-mobile-maxi",
@@ -107,7 +107,7 @@
    "lien": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "source": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-mobile-unlimited",
@@ -134,7 +134,7 @@
    "lien": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "source": "https://www.proximus.be/fr/id_cr_msub/particuliers/mobile/abonnements-gsm.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-payandgo-plus-15",
@@ -178,7 +178,7 @@
    "appels": "illimités",
    "vitesse": "5G",
    "engagement": "sans engagement",
-   "conditions": "15 EUR/mois pour 12 Go, appels et SMS illimites. Aucune promo sur cet abonnement seul : verifie sur orange.be/fr/mobile/abonnements-gsm le 18/10/2026. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Aucune promo Black Friday sur cet abonnement (verifie le 18/11/2026). Toujours sans promo le 19/11/2026 (orange.be/fr/mobile/abonnements-gsm). Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant.",
+   "conditions": "15 EUR/mois pour 12 Go, appels et SMS illimites. Aucune promo sur cet abonnement seul : verifie sur orange.be/fr/mobile/abonnements-gsm le 18/10/2026. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Aucune promo Black Friday sur cet abonnement (verifie le 18/11/2026). Toujours sans promo le 19/11/2026 (orange.be/fr/mobile/abonnements-gsm). Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant. Volume et prix reconfirmes le 25/12/2026 par lecture en direct de orange.be/fr/mobile/abonnements-gsm : 12 GB a 15 EUR/mois, toujours sans promo. Ecrit le 26/12/2026.",
    "jeune": false,
    "regions": [
     "BXL",
@@ -188,7 +188,7 @@
    "lien": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "source": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-mobile-medium",
@@ -196,7 +196,7 @@
    "produit": "mobile",
    "nom": "Orange Mobile Medium",
    "prix_mensuel": 23,
-   "promo_texte": "-8 EUR/mois pendant 6 mois (promotion de fin d'annee) : 15 EUR/mois au lieu de 23 EUR, puis 23 EUR/mois des le 7e mois, pour tout nouvel abonnement commande en ligne, jusqu'au 31/12/2026 inclus",
+   "promo_texte": "-8 EUR/mois pendant 6 mois (promotion de fin d'annee) : 15 EUR/mois au lieu de 23 EUR, puis 23 EUR/mois des le 7e mois, pour tout nouvel abonnement commande en ligne du 01/12/2026 au 30/12/2026 inclus",
    "promo_mois": 6,
    "promo_prix_mensuel": 15,
    "frais_activation": 0,
@@ -205,7 +205,7 @@
    "appels": "illimités",
    "vitesse": "5G",
    "engagement": "sans engagement",
-   "conditions": "Nouvelle promo web relevee sur orange.be le 18/10/2026 (l'abonnement etait sans promo le 13/10). Reservee aux nouveaux abonnements commandes en ligne. Revu le 31/10/2026 : ni orange.be/fr/mobile/abonnements-gsm ni astel.be/operateurs/orange/promotion n'affiche de date de fin ; les prix sont inchanges (Medium 23 -> 16, Large 29 -> 21, Unlimited 40 -> 30). Astel affiche toujours 24 EUR pour Mobile Large : l'officiel prime. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Promo Black Friday Orange : Black Week du 23/11, Black Friday le 27/11 et Cyber Monday le 30/11/2026. Offre valable du 14/11/2026 au 30/11/2026 inclus. Reconfirme le 19/11/2026 sur orange.be/fr/mobile/abonnements-gsm (prix et durees identiques a la veille) ; la matrice Astel de novembre nomme la promo « Orange web Black Friday » et test-achats, page mise a jour le 19/11/2026, en fixe la fin au 30/11/2026 : la date de fin a donc desormais deux sources. Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Fin du Black Friday le 30/11/2026 et nouvelle promo de fin d'annee, etablie le 04/12/2026 et reconfirmee le 06/12/2026 sur astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Medium 15 EUR au lieu de 23 EUR, remise de 8 EUR pendant 6 mois ; Large 24 EUR au lieu de 29 EUR, remise de 5 EUR A VIE ; Unlimited n'est plus propose seul en promotion (il n'apparait que dans les packs). Sources concordantes du 04/12 : mon-abonnement-gsm.be/operateurs-gsm/orange-belgique (page datee du 03/12/2026) donne Medium 15/23 sur 6 mois et Large 24/29 a vie ; callmepower.be (calendrier de decembre) ecrit « 30 decembre : Orange retire 10 EUR par mois a vie sur la Livebox et la Livebox Up, 15 EUR sur la Livebox Giga et 5 EUR sur Orange Mobile Large » ; selectra.be/fr/telecom/fournisseurs/orange (tableau du 04/12/2026) donne Unlimited a 40 EUR sans aucun prix promo. LECON : une fin de Black Friday n'est pas un retour en arriere, c'est un nouveau bareme. Les deux hypotheses formulees le 21/11 pour Large (retour a 21 EUR a vie ou a 29 EUR normal) etaient toutes les deux fausses. ATTENTION : test-achats.be/hightech/telecom/news/promotions-telecom, mis a jour le 01/12/2026 a 09h43, affiche encore les trois promos Black Friday avec leur date de fin au 30/11/2026 : c'est une page perimee sur ce point, elle ne vaut pas source pour decembre. La remise a change de MONTANT ET DE DUREE : -7 EUR/12 mois (Black Friday) devient -8 EUR/6 mois. La remise est plus grosse mais deux fois plus courte, donc le cout sur 12 mois AUGMENTE : 15x6 + 23x6 = 228 EUR contre 16x12 = 192 EUR auparavant. Reconfirme le 10/12/2026 par astel.be/prix-abonnement/orange/promotion (« decembre 2026 »), qui redonne le palier au mot pres : « 15 EUR/mois pendant 6 mois, puis 23 EUR/mois », soit -8 EUR/mois pendant 6 mois seulement. C'est bien une promo courte, et non une remise a vie. Reverifie le 12/12/2026 par lecture EN DIRECT (navigateur integre) de astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Mobile Medium 15 EUR/mois pendant 6 mois puis 23 EUR (-8 EUR/mois pendant 6 mois), Mobile Large 24 EUR au lieu de 29 EUR (-5 EUR/mois a vie), Love Duo Livebox Up + Mobile Large 65,50 au lieu de 80,50 (-15 EUR a vie), Love Trio Livebox Up + decodeur + Large 85,50 au lieu de 100,50 (-15 EUR a vie), Love Duo Livebox Up + Unlimited 81 au lieu de 91 (-10 EUR a vie), Love Trio Livebox Up + decodeur + Unlimited 101 au lieu de 111 (-10 EUR a vie). Toutes nos valeurs sont inchangees au centime. La page ne publie plus aucune date de fin : l'echeance du 30/12/2026 encodee vient des pages officielles Orange et n'a pas pu etre reverifiee ce jour. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant.  COMPTE A REBOURS OFFICIEL RELEVE EN DIRECT SUR orange.be/fr LE 23/12/2026 VERS 21 H 00 UTC : « 8 jours 02 heures 50 minutes » restants sur la reduction de 8 EUR/mois du Mobile 70 GB, soit une fin le 31/12/2026 a minuit. La promo court donc jusqu'au 31/12/2026 INCLUS, et non jusqu'au 30/12/2026 : c'est la premiere date de fin Orange sourcee par l'operateur depuis le 12/12, Astel n'en publiant toujours aucune (sa page du 23/12 la nomme seulement « promotion web de fin d'annee »).",
+   "conditions": "Nouvelle promo web relevee sur orange.be le 18/10/2026 (l'abonnement etait sans promo le 13/10). Reservee aux nouveaux abonnements commandes en ligne. Revu le 31/10/2026 : ni orange.be/fr/mobile/abonnements-gsm ni astel.be/operateurs/orange/promotion n'affiche de date de fin ; les prix sont inchanges (Medium 23 -> 16, Large 29 -> 21, Unlimited 40 -> 30). Astel affiche toujours 24 EUR pour Mobile Large : l'officiel prime. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Promo Black Friday Orange : Black Week du 23/11, Black Friday le 27/11 et Cyber Monday le 30/11/2026. Offre valable du 14/11/2026 au 30/11/2026 inclus. Reconfirme le 19/11/2026 sur orange.be/fr/mobile/abonnements-gsm (prix et durees identiques a la veille) ; la matrice Astel de novembre nomme la promo « Orange web Black Friday » et test-achats, page mise a jour le 19/11/2026, en fixe la fin au 30/11/2026 : la date de fin a donc desormais deux sources. Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Fin du Black Friday le 30/11/2026 et nouvelle promo de fin d'annee, etablie le 04/12/2026 et reconfirmee le 06/12/2026 sur astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Medium 15 EUR au lieu de 23 EUR, remise de 8 EUR pendant 6 mois ; Large 24 EUR au lieu de 29 EUR, remise de 5 EUR A VIE ; Unlimited n'est plus propose seul en promotion (il n'apparait que dans les packs). Sources concordantes du 04/12 : mon-abonnement-gsm.be/operateurs-gsm/orange-belgique (page datee du 03/12/2026) donne Medium 15/23 sur 6 mois et Large 24/29 a vie ; callmepower.be (calendrier de decembre) ecrit « 30 decembre : Orange retire 10 EUR par mois a vie sur la Livebox et la Livebox Up, 15 EUR sur la Livebox Giga et 5 EUR sur Orange Mobile Large » ; selectra.be/fr/telecom/fournisseurs/orange (tableau du 04/12/2026) donne Unlimited a 40 EUR sans aucun prix promo. LECON : une fin de Black Friday n'est pas un retour en arriere, c'est un nouveau bareme. Les deux hypotheses formulees le 21/11 pour Large (retour a 21 EUR a vie ou a 29 EUR normal) etaient toutes les deux fausses. ATTENTION : test-achats.be/hightech/telecom/news/promotions-telecom, mis a jour le 01/12/2026 a 09h43, affiche encore les trois promos Black Friday avec leur date de fin au 30/11/2026 : c'est une page perimee sur ce point, elle ne vaut pas source pour decembre. La remise a change de MONTANT ET DE DUREE : -7 EUR/12 mois (Black Friday) devient -8 EUR/6 mois. La remise est plus grosse mais deux fois plus courte, donc le cout sur 12 mois AUGMENTE : 15x6 + 23x6 = 228 EUR contre 16x12 = 192 EUR auparavant. Reconfirme le 10/12/2026 par astel.be/prix-abonnement/orange/promotion (« decembre 2026 »), qui redonne le palier au mot pres : « 15 EUR/mois pendant 6 mois, puis 23 EUR/mois », soit -8 EUR/mois pendant 6 mois seulement. C'est bien une promo courte, et non une remise a vie. Reverifie le 12/12/2026 par lecture EN DIRECT (navigateur integre) de astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Mobile Medium 15 EUR/mois pendant 6 mois puis 23 EUR (-8 EUR/mois pendant 6 mois), Mobile Large 24 EUR au lieu de 29 EUR (-5 EUR/mois a vie), Love Duo Livebox Up + Mobile Large 65,50 au lieu de 80,50 (-15 EUR a vie), Love Trio Livebox Up + decodeur + Large 85,50 au lieu de 100,50 (-15 EUR a vie), Love Duo Livebox Up + Unlimited 81 au lieu de 91 (-10 EUR a vie), Love Trio Livebox Up + decodeur + Unlimited 101 au lieu de 111 (-10 EUR a vie). Toutes nos valeurs sont inchangees au centime. La page ne publie plus aucune date de fin : l'echeance du 30/12/2026 encodee vient des pages officielles Orange et n'a pas pu etre reverifiee ce jour. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant.  COMPTE A REBOURS OFFICIEL RELEVE EN DIRECT SUR orange.be/fr LE 23/12/2026 VERS 21 H 00 UTC : « 8 jours 02 heures 50 minutes » restants sur la reduction de 8 EUR/mois du Mobile 70 GB, soit une fin le 31/12/2026 a minuit. La promo court donc jusqu'au 31/12/2026 INCLUS, et non jusqu'au 30/12/2026 : c'est la premiere date de fin Orange sourcee par l'operateur depuis le 12/12, Astel n'en publiant toujours aucune (sa page du 23/12 la nomme seulement « promotion web de fin d'annee »). DATE DE FIN CORRIGEE LE 25/12/2026, DU 31/12 AU 30/12/2026 : la section « Conditions des promotions » de orange.be/fr/mobile/abonnements-gsm, lue en direct, ecrit « Offre valable du 1/12/2026 jusqu'au 30/12/2026 inclus » pour « Promo - Orange Mobile Medium: -8 EUR/6mois ». Le compte a rebours de la page d'accueil affichait le meme jour 6 j 18 h 58 min, soit une fin au 31/12 inclus : un jour d'ecart entre deux sources du meme operateur. Le texte contractuel prime sur le bandeau marketing, la lecon du 23/12 sur le compte a rebours est donc renversee. Ecrit le 26/12/2026.",
    "jeune": false,
    "regions": [
     "BXL",
@@ -215,7 +215,7 @@
    "lien": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "source": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-mobile-large",
@@ -223,7 +223,7 @@
    "produit": "mobile",
    "nom": "Orange Mobile Large",
    "prix_mensuel": 29,
-   "promo_texte": "-5 EUR/mois a vie (24 EUR/mois au lieu de 29 EUR) pour tout nouvel abonnement commande en ligne, jusqu'au 30/12/2026 inclus",
+   "promo_texte": "-5 EUR/mois a vie (24 EUR/mois au lieu de 29 EUR) pour tout nouvel abonnement commande en ligne du 01/12/2026 au 30/12/2026 inclus",
    "promo_mois": 999,
    "promo_prix_mensuel": 24,
    "frais_activation": 0,
@@ -232,7 +232,7 @@
    "appels": "illimités",
    "vitesse": "5G",
    "engagement": "sans engagement",
-   "conditions": "Promo renforcee le 18/10/2026 sur orange.be : -8 EUR/mois (21 EUR) au lieu de -5 EUR/mois (24 EUR) le 13/10. Astel affichait encore 24 EUR le 18/10 : le site officiel prime. Revu le 27/10/2026 : astel.be/operateurs/orange/promotion affiche toujours 24 EUR (-5 EUR/mois) la ou orange.be detaille 21 EUR (-8 EUR/mois). Le site officiel prime. Revu le 28/10/2026 : test-achats.be (page du 26/10/2026) confirme lui aussi 21 EUR au lieu de 29 EUR en reduction a vie jusqu'au 01/11/2026, contre 24 EUR chez Astel. Deux sources sur trois donnent 21 EUR : arbitrage confirme. Revu le 31/10/2026 : ni orange.be/fr/mobile/abonnements-gsm ni astel.be/operateurs/orange/promotion n'affiche de date de fin ; les prix sont inchanges (Medium 23 -> 16, Large 29 -> 21, Unlimited 40 -> 30). Astel affiche toujours 24 EUR pour Mobile Large : l'officiel prime. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Promo Black Friday Orange : Black Week du 23/11, Black Friday le 27/11 et Cyber Monday le 30/11/2026. Offre valable du 14/11/2026 au 30/11/2026 inclus. Le 11/11/2026 la remise etait de 8 EUR/mois sans limite de duree (21 EUR/mois) : le Black Friday l'a portee a 10 EUR/mois mais limitee a 12 mois. Reconfirme le 19/11/2026 sur orange.be/fr/mobile/abonnements-gsm (prix et durees identiques a la veille) ; la matrice Astel de novembre nomme la promo « Orange web Black Friday » et test-achats, page mise a jour le 19/11/2026, en fixe la fin au 30/11/2026 : la date de fin a donc desormais deux sources. Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Fin du Black Friday le 30/11/2026 et nouvelle promo de fin d'annee, etablie le 04/12/2026 et reconfirmee le 06/12/2026 sur astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Medium 15 EUR au lieu de 23 EUR, remise de 8 EUR pendant 6 mois ; Large 24 EUR au lieu de 29 EUR, remise de 5 EUR A VIE ; Unlimited n'est plus propose seul en promotion (il n'apparait que dans les packs). Sources concordantes du 04/12 : mon-abonnement-gsm.be/operateurs-gsm/orange-belgique (page datee du 03/12/2026) donne Medium 15/23 sur 6 mois et Large 24/29 a vie ; callmepower.be (calendrier de decembre) ecrit « 30 decembre : Orange retire 10 EUR par mois a vie sur la Livebox et la Livebox Up, 15 EUR sur la Livebox Giga et 5 EUR sur Orange Mobile Large » ; selectra.be/fr/telecom/fournisseurs/orange (tableau du 04/12/2026) donne Unlimited a 40 EUR sans aucun prix promo. LECON : une fin de Black Friday n'est pas un retour en arriere, c'est un nouveau bareme. Les deux hypotheses formulees le 21/11 pour Large (retour a 21 EUR a vie ou a 29 EUR normal) etaient toutes les deux fausses. ATTENTION : test-achats.be/hightech/telecom/news/promotions-telecom, mis a jour le 01/12/2026 a 09h43, affiche encore les trois promos Black Friday avec leur date de fin au 30/11/2026 : c'est une page perimee sur ce point, elle ne vaut pas source pour decembre. promo_mois est le champ le plus volatil du tableau sur cette offre : a vie, puis 12 mois le 14/11 (Black Friday), puis a vie de nouveau le 01/12. Verifier la duree a chaque fois que le prix bouge. La date de fin du 30/12/2026 vient de callmepower (une seule source pour la date, mais coherente avec le regroupement de toutes les remises en ligne Orange au 30/12 que test-achats date aussi du 30/12 pour l'internet). Reconfirme le 10/12/2026 par astel.be/prix-abonnement/orange/promotion, page intitulee « decembre 2026 », qui redonne ce prix de reference et ce prix promo au centime, ainsi que le caractere « a vie » (toute la duree du contrat) de la remise web. Rappel de l'echeance : la fenetre de SOUSCRIPTION de ces remises en ligne ferme le 30/12/2026 ; la remise reste acquise a qui a souscrit avant cette date. Reverifie le 12/12/2026 par lecture EN DIRECT (navigateur integre) de astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Mobile Medium 15 EUR/mois pendant 6 mois puis 23 EUR (-8 EUR/mois pendant 6 mois), Mobile Large 24 EUR au lieu de 29 EUR (-5 EUR/mois a vie), Love Duo Livebox Up + Mobile Large 65,50 au lieu de 80,50 (-15 EUR a vie), Love Trio Livebox Up + decodeur + Large 85,50 au lieu de 100,50 (-15 EUR a vie), Love Duo Livebox Up + Unlimited 81 au lieu de 91 (-10 EUR a vie), Love Trio Livebox Up + decodeur + Unlimited 101 au lieu de 111 (-10 EUR a vie). Toutes nos valeurs sont inchangees au centime. La page ne publie plus aucune date de fin : l'echeance du 30/12/2026 encodee vient des pages officielles Orange et n'a pas pu etre reverifiee ce jour. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant.  Reconfirme au centime le 23/12/2026 par astel.be/operateurs/orange/promotion (mise a jour du jour) : 24 EUR au lieu de 29 EUR, -5 EUR/mois a vie. ATTENTION, DIVERGENCE DE DATE NON TRANCHEE : notre promo_texte porte « jusqu'au 30/12/2026 » alors que le compte a rebours officiel du Mobile 70 GB, lu le meme jour, expire le 31/12/2026. Aucune source ne date la promo du Mobile Large : la date du 30/12 est conservee faute de preuve, mais elle est probablement fausse d'un jour. A rouvrir avant le 30.",
+   "conditions": "Promo renforcee le 18/10/2026 sur orange.be : -8 EUR/mois (21 EUR) au lieu de -5 EUR/mois (24 EUR) le 13/10. Astel affichait encore 24 EUR le 18/10 : le site officiel prime. Revu le 27/10/2026 : astel.be/operateurs/orange/promotion affiche toujours 24 EUR (-5 EUR/mois) la ou orange.be detaille 21 EUR (-8 EUR/mois). Le site officiel prime. Revu le 28/10/2026 : test-achats.be (page du 26/10/2026) confirme lui aussi 21 EUR au lieu de 29 EUR en reduction a vie jusqu'au 01/11/2026, contre 24 EUR chez Astel. Deux sources sur trois donnent 21 EUR : arbitrage confirme. Revu le 31/10/2026 : ni orange.be/fr/mobile/abonnements-gsm ni astel.be/operateurs/orange/promotion n'affiche de date de fin ; les prix sont inchanges (Medium 23 -> 16, Large 29 -> 21, Unlimited 40 -> 30). Astel affiche toujours 24 EUR pour Mobile Large : l'officiel prime. Verifie le 01/11/2026 sur orange.be/fr/mobile/abonnements-gsm : volumes et prix inchanges (Medium 23 -> 16 EUR sur 12 mois, Large 29 -> 21 EUR pendant la duree du contrat, Unlimited 40 -> 30 EUR sur 12 mois) et aucune date calendaire affichee. La fenetre du 05/10 au 01/11/2026 citee dans le texte de la promo n'est plus confirmee par aucune source. astel.be/operateurs/orange/promotion, toujours intitulee « octobre 2026 », chiffre encore Mobile Large a 24 EUR : l'officiel prime. Black Friday : le 11/11/2026, orange.be/fr/produits-et-services/black-friday et sa page abonnement-gsm annoncent des promos pour la Black Week du 23/11, le Black Friday du 27/11 et le Cyber Monday du 30/11/2026, mais indiquent que les offres \"arrivent bientot\" : aucun prix n'est encore publie. Premier operateur apres Proximus a annoncer une campagne Black Friday. test-achats (page du 02/11/2026) place par ailleurs la fin de la promo Mobile Large au 12/11/2026 et chiffre cette offre a 24 EUR ; orange.be, qui prime, affiche toujours 21 EUR sans date de fin le 11/11. A revoir des le 13/11. Promo Black Friday Orange : Black Week du 23/11, Black Friday le 27/11 et Cyber Monday le 30/11/2026. Offre valable du 14/11/2026 au 30/11/2026 inclus. Le 11/11/2026 la remise etait de 8 EUR/mois sans limite de duree (21 EUR/mois) : le Black Friday l'a portee a 10 EUR/mois mais limitee a 12 mois. Reconfirme le 19/11/2026 sur orange.be/fr/mobile/abonnements-gsm (prix et durees identiques a la veille) ; la matrice Astel de novembre nomme la promo « Orange web Black Friday » et test-achats, page mise a jour le 19/11/2026, en fixe la fin au 30/11/2026 : la date de fin a donc desormais deux sources. Reconfirme le 20/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR / 3 Go, Small 15 EUR / 12 Go sans promo, Medium 16 au lieu de 23 (70 Go), Large 19 au lieu de 29 (140 Go), Unlimited 26 au lieu de 40 (illimite, 512 kbps au-dela de 300 Go), promos de 12 mois reservees aux commandes en ligne. 3e jour consecutif sans aucun changement. La page Black Friday officielle, relue le meme jour, plafonne la remise mobile a 14 EUR/mois (ce qui correspond exactement a Unlimited) et annonce la Black Week le 23/11, le Black Friday le 27/11 et le Cyber Monday le 30/11/2026 : de nouvelles baisses sont possibles des le 23/11, a verifier ce jour-la. Reverifie le 21/11/2026 sur orange.be/fr/mobile/abonnements-gsm : Child 5 EUR (3 GB, 150 min, max 2 cartes, a partir de la 2e), Small 15 EUR (12 GB) sans promo, Medium 16 EUR pendant 12 mois puis 23 EUR (70 GB, remise de 7 EUR, avantage 84 EUR), Large 19 EUR pendant 12 mois puis 29 EUR (140 GB, remise de 10 EUR, 120 EUR/an), Unlimited 26 EUR pendant 12 mois puis 40 EUR (illimite, 512 kbps au-dela de 300 GB, remise de 14 EUR, avantage 168 EUR). Promos reservees aux commandes en ligne, 12 mois, aucune date de fin ecrite sur la page. 4e jour consecutif sans aucun changement, au centime. La page Black Friday officielle plafonne la remise mobile a 14 EUR/mois, ce qui correspond exactement a Unlimited : rien de cache cote mobile. Fin du Black Friday le 30/11/2026 et nouvelle promo de fin d'annee, etablie le 04/12/2026 et reconfirmee le 06/12/2026 sur astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Medium 15 EUR au lieu de 23 EUR, remise de 8 EUR pendant 6 mois ; Large 24 EUR au lieu de 29 EUR, remise de 5 EUR A VIE ; Unlimited n'est plus propose seul en promotion (il n'apparait que dans les packs). Sources concordantes du 04/12 : mon-abonnement-gsm.be/operateurs-gsm/orange-belgique (page datee du 03/12/2026) donne Medium 15/23 sur 6 mois et Large 24/29 a vie ; callmepower.be (calendrier de decembre) ecrit « 30 decembre : Orange retire 10 EUR par mois a vie sur la Livebox et la Livebox Up, 15 EUR sur la Livebox Giga et 5 EUR sur Orange Mobile Large » ; selectra.be/fr/telecom/fournisseurs/orange (tableau du 04/12/2026) donne Unlimited a 40 EUR sans aucun prix promo. LECON : une fin de Black Friday n'est pas un retour en arriere, c'est un nouveau bareme. Les deux hypotheses formulees le 21/11 pour Large (retour a 21 EUR a vie ou a 29 EUR normal) etaient toutes les deux fausses. ATTENTION : test-achats.be/hightech/telecom/news/promotions-telecom, mis a jour le 01/12/2026 a 09h43, affiche encore les trois promos Black Friday avec leur date de fin au 30/11/2026 : c'est une page perimee sur ce point, elle ne vaut pas source pour decembre. promo_mois est le champ le plus volatil du tableau sur cette offre : a vie, puis 12 mois le 14/11 (Black Friday), puis a vie de nouveau le 01/12. Verifier la duree a chaque fois que le prix bouge. La date de fin du 30/12/2026 vient de callmepower (une seule source pour la date, mais coherente avec le regroupement de toutes les remises en ligne Orange au 30/12 que test-achats date aussi du 30/12 pour l'internet). Reconfirme le 10/12/2026 par astel.be/prix-abonnement/orange/promotion, page intitulee « decembre 2026 », qui redonne ce prix de reference et ce prix promo au centime, ainsi que le caractere « a vie » (toute la duree du contrat) de la remise web. Rappel de l'echeance : la fenetre de SOUSCRIPTION de ces remises en ligne ferme le 30/12/2026 ; la remise reste acquise a qui a souscrit avant cette date. Reverifie le 12/12/2026 par lecture EN DIRECT (navigateur integre) de astel.be/operateurs/orange/promotion (« Toutes les promotions Orange en decembre 2026 ») : Mobile Medium 15 EUR/mois pendant 6 mois puis 23 EUR (-8 EUR/mois pendant 6 mois), Mobile Large 24 EUR au lieu de 29 EUR (-5 EUR/mois a vie), Love Duo Livebox Up + Mobile Large 65,50 au lieu de 80,50 (-15 EUR a vie), Love Trio Livebox Up + decodeur + Large 85,50 au lieu de 100,50 (-15 EUR a vie), Love Duo Livebox Up + Unlimited 81 au lieu de 91 (-10 EUR a vie), Love Trio Livebox Up + decodeur + Unlimited 101 au lieu de 111 (-10 EUR a vie). Toutes nos valeurs sont inchangees au centime. La page ne publie plus aucune date de fin : l'echeance du 30/12/2026 encodee vient des pages officielles Orange et n'a pas pu etre reverifiee ce jour. Reverifie le 22/12/2026 sur astel.be/operateurs/orange (mise a jour du 21/12/2026) et astel.be/operateurs/orange/promotion (mise a jour du 22/12/2026) : Livebox 53 vers 43, Livebox Up 62 vers 52, Livebox Giga 72 vers 57 (-10, -10 et -15 EUR/mois a vie), Mobile Small 15, Mobile Medium 23 vers 15 pendant 6 mois, Mobile Large 29 vers 24 a vie, Mobile Unlimited 40, Love Duo Up + Small 70 vers 60, Up + Large 80,50 vers 65,50, Up + Unlimited 91 vers 81, Love Trio Up + decodeur + Small 90 vers 80, Up + decodeur + Large 100,50 vers 85,50, Up + decodeur + Unlimited 111 vers 101. Toutes nos valeurs sont inchangees au centime. Le piege de l'etiquette a vie sur Love Duo Up + Medium est reconduit a l'identique ce jour : Astel annonce 57 EUR au lieu de 75 EUR avec la mention -18 EUR/mois a vie, tout en decomposant elle-meme la remise en -10 EUR a vie sur l'internet, -8 EUR pendant 6 mois SEULEMENT sur Mobile Medium et un avantage multi-produits de -10 EUR deja inclus ; le prix durable reste donc 65 EUR, notre valeur encodee. Meme raisonnement pour la variante Trio Up + decodeur + Medium, qu'Astel chiffre 77 EUR sur une reference de 95 EUR (prix durable 85 EUR) et que nous n'encodons toujours pas, faute d'un tiers publiant ce resultat de 85 EUR. Hausse Orange annoncee au 10/01/2027 par callmepower.be (relu le 22/12/2026) : +0,50 a +1,50 EUR/mois sur les abonnements mobiles actuels, +0,70 a +2,30 EUR/mois sur les anciens, +2 a +3 EUR/mois sur l'internet ; Mobile Child passe de 3 a 5 Go et Mobile Unlimited recoit 3 EUR de remise par mois s'il est combine a un internet Livebox. A encoder le 10/01/2027, pas avant.  Reconfirme au centime le 23/12/2026 par astel.be/operateurs/orange/promotion (mise a jour du jour) : 24 EUR au lieu de 29 EUR, -5 EUR/mois a vie. ATTENTION, DIVERGENCE DE DATE NON TRANCHEE : notre promo_texte porte « jusqu'au 30/12/2026 » alors que le compte a rebours officiel du Mobile 70 GB, lu le meme jour, expire le 31/12/2026. Aucune source ne date la promo du Mobile Large : la date du 30/12 est conservee faute de preuve, mais elle est probablement fausse d'un jour. A rouvrir avant le 30. DIVERGENCE DE DATE CLOSE LE 25/12/2026 EN FAVEUR DU 30/12 : les « Conditions des promotions » de orange.be/fr/mobile/abonnements-gsm, lues en direct, ecrivent « Offre valable du 1/12/2026 jusqu'au 30/12/2026 inclus » pour « Promo - Orange Mobile Large: -5 EUR a vie ». La date du 30/12, jusque-la seulement heritee de callmepower, est desormais sourcee par l'operateur lui-meme. Prix inchanges au centime. Ecrit le 26/12/2026.",
    "jeune": false,
    "regions": [
     "BXL",
@@ -242,7 +242,7 @@
    "lien": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "source": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-mobile-unlimited",
@@ -269,7 +269,7 @@
    "lien": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "source": "https://www.orange.be/fr/mobile/abonnements-gsm",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-mobile-child",
@@ -457,7 +457,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/mobile.html",
    "source": "www2.telenet.be (FR + NL) + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-mobile-unlimited",
@@ -483,7 +483,7 @@
    "lien": "https://www2.telenet.be/residential/fr/produits/mobile.html",
    "source": "www2.telenet.be (FR + NL) + astel.be",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-mobile-junior",
@@ -536,7 +536,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "base-20",
@@ -563,7 +563,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans/base-20.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "base-29",
@@ -590,7 +590,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "base-39",
@@ -617,7 +617,7 @@
    "lien": "https://www.base.be/en/mobile/monthly-plans.html",
    "source": "https://www.base.be/en/promo/webdeal.html",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "mobilevikings-10go",
@@ -860,7 +860,7 @@
    "lien": "https://www.heytelecom.be/fr/mobile",
    "source": "https://www.heytelecom.be/fr/mobile",
    "a_verifier": false,
-   "date_verif": "2026-11-09"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "hey-mobile-m",
@@ -868,16 +868,16 @@
    "produit": "mobile",
    "nom": "hey! mobile M",
    "prix_mensuel": 9,
-   "promo_texte": "",
-   "promo_mois": 0,
-   "promo_prix_mensuel": null,
+   "promo_texte": "7 EUR/mois au lieu de 9 EUR a vie (-2 EUR/mois) + 10 Go de data en plus (25 -> 35 Go), pour toute commande jusqu'au 30/12/2026 inclus",
+   "promo_mois": 999,
+   "promo_prix_mensuel": 7,
    "frais_activation": 0,
    "frais_equipement": 0,
-   "data": "25 Go en Belgique et dans l'UE",
+   "data": "35 Go en Belgique (25 Go + 10 Go de promo) et dans l'UE",
    "appels": "illimités",
    "vitesse": "",
    "engagement": "sans engagement",
-   "conditions": "Nouvelle fenetre de commande ouverte le 26/10/2026 (la precedente se terminait le 25/10) : heytelecom.be/fr/abonnements-mobiles annonce la reduction de -2 EUR/mois a vie pour les commandes jusqu'au 01/11/2026 inclus, verifiee le 27/10/2026. Les 10 Go supplementaires de la campagne precedente ne sont plus offerts : le forfait revient a 25 Go. Promo non cumulable avec une autre promotion. Une reduction multi-produits de -4 EUR/mois existe sur les forfaits L et Unlimited en combinaison avec un internet hey! (jusqu'au 01/11/2026). Revu le 28/10/2026 : heytelecom.be/fr/abonnements-mobiles affiche toujours la fenetre du 26/10/26 au 01/11/26 inclus, 7 EUR au lieu de 9 EUR a vie, et 25 Go (toujours sans les 10 Go supplementaires de la fenetre precedente). Revu le 31/10/2026 : heytelecom.be/fr/abonnements-mobiles affiche toujours la fenetre du 26/10 au 01/11/2026 inclus, 7 EUR au lieu de 9 EUR a vie, 25 Go (toujours sans les 10 Go de la fenetre precedente). Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. La remise de -2 EUR/mois (7 EUR au lieu de 9 EUR) a pris fin le 01/11/2026 et n'a pas ete reconduite : verifie le 05/11/2026 sur heytelecom.be, qui affiche la fenetre du 26/10/26 au 01/11/26 comme close et ne propose plus de promo sur le M.",
+   "conditions": "Nouvelle fenetre de commande ouverte le 26/10/2026 (la precedente se terminait le 25/10) : heytelecom.be/fr/abonnements-mobiles annonce la reduction de -2 EUR/mois a vie pour les commandes jusqu'au 01/11/2026 inclus, verifiee le 27/10/2026. Les 10 Go supplementaires de la campagne precedente ne sont plus offerts : le forfait revient a 25 Go. Promo non cumulable avec une autre promotion. Une reduction multi-produits de -4 EUR/mois existe sur les forfaits L et Unlimited en combinaison avec un internet hey! (jusqu'au 01/11/2026). Revu le 28/10/2026 : heytelecom.be/fr/abonnements-mobiles affiche toujours la fenetre du 26/10/26 au 01/11/26 inclus, 7 EUR au lieu de 9 EUR a vie, et 25 Go (toujours sans les 10 Go supplementaires de la fenetre precedente). Revu le 31/10/2026 : heytelecom.be/fr/abonnements-mobiles affiche toujours la fenetre du 26/10 au 01/11/2026 inclus, 7 EUR au lieu de 9 EUR a vie, 25 Go (toujours sans les 10 Go de la fenetre precedente). Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. La remise de -2 EUR/mois (7 EUR au lieu de 9 EUR) a pris fin le 01/11/2026 et n'a pas ete reconduite : verifie le 05/11/2026 sur heytelecom.be, qui affiche la fenetre du 26/10/26 au 01/11/26 comme close et ne propose plus de promo sur le M. PROMO RETROUVEE LE 25/12/2026 PAR LECTURE EN DIRECT DE heytelecom.be/fr/abonnements-mobiles, site considere comme bloque depuis le debut du projet et qui s'ouvre sans difficulte dans le navigateur integre : le forfait M est affiche a 7 EUR au lieu de 9 EUR a vie, avec 35 Go au lieu de 25. Le texte de la page (« Offre disponible jusqu'au 30 decembre ») et son compte a rebours (5 j 18 h 54) concordent, contrairement a ceux d'Orange le meme jour. Convention du tableau : le champ data porte le volume PROMO, comme sur hey-mobile-l. Les 4 autres offres hey! sont confirmees au centime. Ecrit le 26/12/2026.",
    "jeune": false,
    "regions": [
     "BXL",
@@ -885,9 +885,9 @@
     "VL"
    ],
    "lien": "https://www.heytelecom.be/fr/mobile",
-   "source": "heytelecom.be/fr/abonnements-mobiles (27/10/2026)",
+   "source": "heytelecom.be/fr/abonnements-mobiles (25/12/2026)",
    "a_verifier": false,
-   "date_verif": "2026-11-09"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "hey-mobile-l",
@@ -914,7 +914,7 @@
    "lien": "https://www.heytelecom.be/fr/mobile",
    "source": "heytelecom.be/fr/abonnements-mobiles + callmepower.be/fr/telecom/fournisseurs/hey (07/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "hey-mobile-unlimited",
@@ -941,7 +941,7 @@
    "lien": "https://www.heytelecom.be/fr/abonnements-mobiles",
    "source": "https://www.heytelecom.be/fr/abonnements-mobiles",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "yoin-30go",
@@ -1289,7 +1289,7 @@
    "lien": "https://www.proximus.be/fr/abonnement-internet",
    "source": "https://www.proximus.be/fr/abonnement-internet",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-flex-internet-tv",
@@ -1478,7 +1478,7 @@
    "lien": "https://www.orange.be/fr/produits-et-services/abonnement-internet",
    "source": "orange.be/fr/produits-et-services/abonnement-internet + astel.be/prix-abonnement/orange/promotion + test-achats.be/hightech/telecom/news/promotions-telecom (11/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-livebox-giga",
@@ -1505,7 +1505,7 @@
    "lien": "https://www.orange.be/fr/produits-et-services/abonnement-internet",
    "source": "orange.be/fr/produits-et-services/abonnement-internet + astel.be/prix-abonnement/orange/promotion + test-achats.be/hightech/telecom/news/promotions-telecom (11/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-love-trio",
@@ -1532,7 +1532,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-internet-basic",
@@ -1558,7 +1558,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-internet-standard",
@@ -1584,7 +1584,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-standard-tv",
@@ -1662,7 +1662,7 @@
    "lien": "https://www.voo.be/fr/offre",
    "source": "https://callmepower.be/fr/telecom/fournisseurs/voo",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "voo-net-giga-max",
@@ -2541,7 +2541,7 @@
    "lien": "https://www.proximus.be/fr/abonnement-internet",
    "source": "https://www.proximus.be/fr/abonnement-internet",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-internet-giga-fiber",
@@ -2568,7 +2568,7 @@
    "lien": "https://www.proximus.be/fr/abonnement-internet",
    "source": "https://www.proximus.be/fr/abonnement-internet",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "proximus-flex-internet-gsm",
@@ -2622,7 +2622,7 @@
    "lien": "https://www.orange.be/fr/produits-et-services/abonnement-internet",
    "source": "orange.be/fr/produits-et-services/abonnement-internet + astel.be/prix-abonnement/orange/promotion + test-achats.be/hightech/telecom/news/promotions-telecom (11/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-love-duo-medium",
@@ -2675,7 +2675,7 @@
    "lien": "https://www2.telenet.be/residential/nl/landingspaginas/tarieven/internet.html",
    "source": "https://www2.telenet.be/residential/fr/produits/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "scarlet-duo",
@@ -2996,7 +2996,7 @@
    "lien": "https://www.voo.be/fr/offre",
    "source": "voo.be/fr/offre + callmepower.be/fr/telecom/fournisseurs/voo/pack (11/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "frais_activation": 0,
@@ -3239,7 +3239,7 @@
    "lien": "https://www.heytelecom.be/fr/internet-maison",
    "source": "https://www.heytelecom.be/fr/internet-maison (07/11/2026) + heytelecom.be/fr",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "yoin-6go",
@@ -3401,7 +3401,7 @@
    "lien": "https://www.orange.be/fr/produits-et-services/abonnement-internet",
    "source": "selectra.be/fr/telecom/fournisseurs/orange/pack-love + comparateur.be (11/10/2026)",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-love-duo-unlimited",
@@ -3455,7 +3455,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "telenet-basic-tv",
@@ -4258,7 +4258,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-23"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-love-duo-up-large",
@@ -4339,7 +4339,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "orange-love-trio-lite-medium",
@@ -4678,7 +4678,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-11-18",
+   "date_verif": "2026-12-25",
    "promo_texte": "-10 EUR/mois pendant toute la duree du contrat : 53 EUR/mois au lieu de 63 EUR + frais de mise en service de 39 EUR offerts, pour toute commande en ligne",
    "promo_mois": 999,
    "promo_prix_mensuel": 53,
@@ -4786,7 +4786,7 @@
    "lien": "https://www.orange.be/fr/packs-internet-tv-mobile",
    "source": "https://www.astel.be/operateurs/orange/promotion",
    "a_verifier": false,
-   "date_verif": "2026-12-22",
+   "date_verif": "2026-12-25",
    "promo_texte": "-10 EUR/mois pendant toute la duree du contrat : 72 EUR/mois au lieu de 82 EUR + frais de mise en service de 39 EUR offerts, pour toute commande en ligne",
    "promo_mois": 999,
    "promo_prix_mensuel": 72,
@@ -5220,7 +5220,7 @@
    "lien": "https://www.base.be/fr/internet.html",
    "source": "astel.be/operateurs/base/promotion (27/10/2026) + base.be/fr/internet.html",
    "a_verifier": false,
-   "date_verif": "2026-12-22"
+   "date_verif": "2026-12-25"
   },
   {
    "id": "base-pack-unlimited-gsm20",
@@ -7729,6 +7729,33 @@
    "source": "www2.telenet.be + astel.be + selectra.be",
    "a_verifier": false,
    "date_verif": "2026-12-22"
+  },
+  {
+   "id": "orange-livebox-giga-tv-plus",
+   "operateur": "Orange Belgium",
+   "produit": "pack",
+   "nom": "Livebox Giga + Orange TV Plus",
+   "prix_mensuel": 104,
+   "promo_texte": "-15 EUR/mois pendant toute la duree du contrat : 89 EUR/mois au lieu de 104 EUR, Netflix Standard inclus, pour toute commande en ligne du 01/12/2026 au 30/12/2026 inclus",
+   "promo_mois": 999,
+   "promo_prix_mensuel": 89,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "illimité (usage raisonnable 3 TB/mois)",
+   "appels": "",
+   "vitesse": "2 Gbps / 100 Mbps",
+   "engagement": "durée indéterminée",
+   "conditions": "Offre ajoutee le 26/12/2026 sur la foi d'une lecture EN DIRECT de orange.be/fr/produits-et-services/internet-tv le 25/12/2026, page officielle decouverte ce jour-la et qui chiffre LES DEUX COTES de chacun de ses trois packs internet+TV : 53 au lieu de 63 (Livebox + TV Lite), 72 au lieu de 82 (Livebox Up + decodeur) et 89 au lieu de 104 pour ce pack. Aucun calcul n'a ete fait : l'operateur publie lui-meme le prix de reference. Sur les packs internet+TV il n'y a pas d'avantage multi-produits, de sorte que la convention d'Orange (somme des prix solo) et la notre (prix du pack) coincident : les deux autres references, 63 et 82, sont confirmees au centime par nos propres champs, ce qui valide la lecture de la troisieme. Comprend la Livebox Giga (2 Gbps) et le decodeur Orange TV Plus avec Netflix Standard inclus. Le trio Livebox Giga + Mobile Unlimited + TV Plus (118 au lieu de 144) a ete instruit le meme jour et REFUSE : notre convention exigerait une reference de 133 (144 moins 11 d'avantage multi-produits) que personne ne publie.",
+   "jeune": false,
+   "regions": [
+    "BXL",
+    "WAL",
+    "VL"
+   ],
+   "lien": "https://www.orange.be/fr/produits-et-services/internet-tv",
+   "source": "orange.be/fr/produits-et-services/internet-tv (25/12/2026)",
+   "a_verifier": false,
+   "date_verif": "2026-12-25"
   }
  ]
 }
