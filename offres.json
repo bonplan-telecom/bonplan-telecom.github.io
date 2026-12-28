@@ -1248,11 +1248,11 @@
    "promo_prix_mensuel": null,
    "frais_activation": 0,
    "frais_equipement": 0,
-   "data": "illimité",
+   "data": "200 Go",
    "appels": "",
    "vitesse": "100 Mbps / 20 Mbps",
    "engagement": "sans engagement",
-   "conditions": "Activation gratuite, auto-installation gratuite ; technicien 79 EUR si auto-installation possible mais refusée. Internet Box Wi-Fi 6 incluse. Vitesse selon l'adresse (cuivre/fibre). Prix de 39,99 EUR confirme le 28/10/2026 par astel.be/operateurs/proximus/promotion, sans reduction mensuelle d'operateur. Revu le 31/10/2026 sur proximus.be/fr/packs/internet-gsm-tv : la remise web (-15 EUR/mois sur Go Fiber, -20 EUR/mois sur Mega et Giga Fiber, 12 mois) est redonnee « jusqu'au 01/11/2026 inclus ». La prolongation au 31/12/2026 annoncee par callmepower (articles du 21 et du 30/10) n'est toujours pas confirmee par l'operateur : 4e verification consecutive de l'officiel. Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Matrice de astel.be/operateurs/proximus/promotion relue integralement le 01/11/2026 : les 42 combinaisons Flex+, les 3 internet seuls, les 5 forfaits mobiles et les 16 tarifs « Promo Kot » sont redonnes a l'identique, sans aucun changement de prix depuis le 31/10. La page est toujours intitulee « octobre 2026 » et n'affiche aucune campagne de novembre. PISTE DE NOM A INSTRUIRE LE 01/01/2027, NON TRANCHEE CE JOUR : callmepower.be (17/12/2026) annonce la hausse de « Internet Start Fiber » de 47,99 a 50,99 EUR au 01/01/2027, un libelle que nous ne portons pas. Il peut s'agir d'un renommage de Internet Light Fiber comme d'une formule distincte : aucune source ne le dit, et la page officielle proximus.be/fr/abonnement-internet, relue en direct le 26/12/2026, ne chiffre que Go Fiber, Mega Fiber et Giga Fiber. Verifier le libelle AVANT d'appliquer la hausse, et ne rien renommer sur la foi d'un seul comparateur. Prix de 39,99 EUR reconfirme le 27/12/2026 sur proximus.be/fr/abonnement-internet (sans promo web), premiere revérification depuis le 18/11/2026. La page officielle ne chiffre que Internet Light, Light Fiber, Go, Go Fiber, Mega Fiber et Giga Fiber : aucune formule Internet Start Fiber n'y figure, et les 47,99 EUR dont callmepower annonce la hausse au 01/01/2027 ne correspondent a aucune ligne du tableau. Aucun renommage.",
+   "conditions": "Activation gratuite, auto-installation gratuite ; technicien 79 EUR si auto-installation possible mais refusée. Internet Box Wi-Fi 6 incluse. Vitesse selon l'adresse (cuivre/fibre). Prix de 39,99 EUR confirme le 28/10/2026 par astel.be/operateurs/proximus/promotion, sans reduction mensuelle d'operateur. Revu le 31/10/2026 sur proximus.be/fr/packs/internet-gsm-tv : la remise web (-15 EUR/mois sur Go Fiber, -20 EUR/mois sur Mega et Giga Fiber, 12 mois) est redonnee « jusqu'au 01/11/2026 inclus ». La prolongation au 31/12/2026 annoncee par callmepower (articles du 21 et du 30/10) n'est toujours pas confirmee par l'operateur : 4e verification consecutive de l'officiel. Verifie le 01/11/2026 : les pages officielles de l'operateur redonnent ce jour la meme fenetre de souscription, dont le 01/11/2026 est le dernier jour (inclus) ; les prix et les conditions sont inchanges. Aucune campagne de remplacement pour novembre n'etait annoncee a cette date, ni par l'operateur, ni par callmepower (dernier article le 30/10), ni par test-achats : cette promo devra etre retiree ou reconduite au prochain passage, en comparant le contenu et pas seulement le prix. Matrice de astel.be/operateurs/proximus/promotion relue integralement le 01/11/2026 : les 42 combinaisons Flex+, les 3 internet seuls, les 5 forfaits mobiles et les 16 tarifs « Promo Kot » sont redonnes a l'identique, sans aucun changement de prix depuis le 31/10. La page est toujours intitulee « octobre 2026 » et n'affiche aucune campagne de novembre. PISTE DE NOM A INSTRUIRE LE 01/01/2027, NON TRANCHEE CE JOUR : callmepower.be (17/12/2026) annonce la hausse de « Internet Start Fiber » de 47,99 a 50,99 EUR au 01/01/2027, un libelle que nous ne portons pas. Il peut s'agir d'un renommage de Internet Light Fiber comme d'une formule distincte : aucune source ne le dit, et la page officielle proximus.be/fr/abonnement-internet, relue en direct le 26/12/2026, ne chiffre que Go Fiber, Mega Fiber et Giga Fiber. Verifier le libelle AVANT d'appliquer la hausse, et ne rien renommer sur la foi d'un seul comparateur. Prix de 39,99 EUR reconfirme le 27/12/2026 sur proximus.be/fr/abonnement-internet (sans promo web), premiere revérification depuis le 18/11/2026. La page officielle ne chiffre que Internet Light, Light Fiber, Go, Go Fiber, Mega Fiber et Giga Fiber : aucune formule Internet Start Fiber n'y figure, et les 47,99 EUR dont callmepower annonce la hausse au 01/01/2027 ne correspondent a aucune ligne du tableau. Aucun renommage. CORRECTION DU 28/12/2026 : le champ data portait « illimite », ce qui est faux. proximus.be/fr/abonnement-internet, lue en direct ce jour, ecrit « Volume internet: 200 GB » sur la carte produit et « 200 GB » dans la colonne Volume Internet de son tableau comparatif, soit deux endroits de la meme page officielle. Le prix de 39,99 EUR, lui, etait juste et est reconfirme. Internet Light et Internet Light Fiber sont les deux seules formules plafonnees de la gamme (200 Go) ; toutes les autres sont illimitees.",
    "jeune": false,
    "regions": [
     "BXL",
@@ -7756,6 +7756,60 @@
    "source": "orange.be/fr/produits-et-services/internet-tv (25/12/2026)",
    "a_verifier": false,
    "date_verif": "2026-12-26"
+  },
+  {
+   "id": "proximus-internet-light",
+   "operateur": "Proximus",
+   "produit": "internet",
+   "nom": "Internet Light",
+   "prix_mensuel": 39.99,
+   "promo_texte": "",
+   "promo_mois": 0,
+   "promo_prix_mensuel": null,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "200 Go",
+   "appels": "",
+   "vitesse": "100 Mbps / 20 Mbps",
+   "engagement": "sans engagement",
+   "conditions": "Formule d'entree de gamme sur reseau CUIVRE, pour les adresses non raccordees a la fibre. Ajoutee le 28/12/2026 : le tableau comparatif de proximus.be/fr/abonnement-internet, lu en direct, la chiffre a 39,99 EUR/mois avec la mention « Aucune promo web », un volume de 200 GB, une vitesse de 100 Mbps en telechargement et 20 Mbps en envoi, et la presente comme « L'internet le moins cher, sans connexion fibre ». Meme prix que Internet Light Fiber, dont elle ne differe que par le support. Activation gratuite, auto-installation gratuite, technicien 79 EUR si l'auto-installation est possible mais refusee. Internet Box Wi-Fi 6 incluse. Elle n'a pas de carte produit sur la page : seul le tableau comparatif la chiffre.",
+   "jeune": false,
+   "regions": [
+    "BXL",
+    "WAL",
+    "VL"
+   ],
+   "lien": "https://www.proximus.be/fr/abonnement-internet",
+   "source": "https://www.proximus.be/fr/abonnement-internet",
+   "a_verifier": false,
+   "date_verif": "2026-12-28"
+  },
+  {
+   "id": "proximus-internet-go",
+   "operateur": "Proximus",
+   "produit": "internet",
+   "nom": "Internet Go",
+   "prix_mensuel": 59.99,
+   "promo_texte": "44,99 EUR/mois pendant 12 mois au lieu de 59,99 EUR (-15 EUR/mois), nouveaux clients, promo web jusqu'au 31/12/2026 inclus",
+   "promo_mois": 12,
+   "promo_prix_mensuel": 44.99,
+   "frais_activation": 0,
+   "frais_equipement": 0,
+   "data": "illimité",
+   "appels": "",
+   "vitesse": "100 Mbps / 30 Mbps",
+   "engagement": "sans engagement",
+   "conditions": "Formule sur reseau CUIVRE, au meme prix que Internet Go Fiber dont elle ne differe que par le support et par la vitesse d'envoi (30 Mbps au lieu de 250). Ajoutee le 28/12/2026 sur deux sources qui s'accordent au centime : le tableau comparatif de proximus.be/fr/abonnement-internet, lu en direct ce jour, la chiffre a « 44,99 EUR au lieu de 59,99 EUR » avec une « promo web » de 180 EUR, soit exactement 15 EUR x 12 mois ; et astel.be/operateurs/proximus/promotion ecrit, dans les conditions de la promo fibre : « Si la fibre ne passe pas encore dans votre rue, vous recevrez Internet Go avec une vitesse internet de 100 Mbps et vous payerez 5 EUR de moins par mois (apres la promo) », soit 64,99 - 5 = 59,99 EUR de prix de reference et le meme 44,99 EUR pendant la promo. A VERIFIER, ET LE MOTIF EST PRECIS : le texte contractuel « Web promo - Internet Giga Fiber, Internet Go Fiber & Internet Mega Fiber » de la meme page officielle ne nomme PAS Internet Go, et la page ne lui donne aucune carte produit. L'explication la plus probable, donnee par Astel, est qu'il s'agit du produit de SUBSTITUTION recu par le client qui commande une formule fibre a une adresse non raccordee, auquel la remise est transposee. Tant que l'operateur ne nomme pas lui-meme Internet Go dans ses conditions de promotion, le drapeau reste leve : ne pas le baisser sur la seule foi du tableau comparatif, qui est la source la plus faible de la page.",
+   "jeune": false,
+   "regions": [
+    "BXL",
+    "WAL",
+    "VL"
+   ],
+   "lien": "https://www.proximus.be/fr/abonnement-internet",
+   "source": "https://www.proximus.be/fr/abonnement-internet",
+   "a_verifier": true,
+   "date_verif": "2026-12-28"
   }
  ]
 }
